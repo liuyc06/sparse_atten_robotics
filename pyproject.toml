@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "m3-flow-pickcube"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "h5py>=3.10", "numpy>=1.24"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["m3_flow"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

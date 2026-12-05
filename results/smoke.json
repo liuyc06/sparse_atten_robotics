@@ -1,0 +1,253 @@
+{
+  "seed": 153,
+  "batch_size": 64,
+  "steps_per_arm": 8,
+  "lr": 0.0003,
+  "device": "cpu",
+  "torch_version": "2.8.0",
+  "euler_steps": 10,
+  "train_episodes": 88,
+  "validation_episodes": 8,
+  "train_transitions": 6712,
+  "validation_transitions": 668,
+  "cache_identity": {
+    "backbone": "dinov2_vits14",
+    "cameras": [
+      "base_camera"
+    ],
+    "image_size": 224,
+    "source_sha256": "492fbcee72b8761d63b8e1a9b542fa566aa69447eeac83c23a5c19c82a2b39e5",
+    "version": 1,
+    "weight_files": {
+      "model.safetensors": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1"
+    },
+    "weights": "runs/pickcube_m64/dinov2"
+  },
+  "arms": {
+    "m3_sparsemax": {
+      "parameters": 46911,
+      "loss_curve": [
+        2.3386545181274414,
+        2.0218722820281982,
+        1.8730865716934204,
+        2.0209603309631348,
+        2.0126891136169434,
+        1.823004961013794,
+        1.9813657999038696,
+        1.9079385995864868
+      ],
+      "validation": {
+        "cm_first4": 5.405057907104492,
+        "cm_all16": 6.985698699951172,
+        "repeat_pose": {
+          "cm_first4": 1.2623120546340942,
+          "cm_all16": 4.14495849609375
+        },
+        "episodes": [
+          {
+            "episode": "traj_88",
+            "frames": 82,
+            "cm_first4": 5.390328884124756,
+            "cm_all16": 6.85184383392334
+          },
+          {
+            "episode": "traj_89",
+            "frames": 83,
+            "cm_first4": 5.390878200531006,
+            "cm_all16": 7.165000915527344
+          },
+          {
+            "episode": "traj_90",
+            "frames": 89,
+            "cm_first4": 5.349676132202148,
+            "cm_all16": 7.147055625915527
+          },
+          {
+            "episode": "traj_91",
+            "frames": 82,
+            "cm_first4": 5.3562541007995605,
+            "cm_all16": 6.77761697769165
+          },
+          {
+            "episode": "traj_92",
+            "frames": 92,
+            "cm_first4": 5.485408782958984,
+            "cm_all16": 7.36476993560791
+          },
+          {
+            "episode": "traj_93",
+            "frames": 83,
+            "cm_first4": 5.48892068862915,
+            "cm_all16": 6.615972518920898
+          },
+          {
+            "episode": "traj_94",
+            "frames": 74,
+            "cm_first4": 5.3491129875183105,
+            "cm_all16": 6.565669059753418
+          },
+          {
+            "episode": "traj_95",
+            "frames": 83,
+            "cm_first4": 5.418355464935303,
+            "cm_all16": 7.295226097106934
+          }
+        ],
+        "sources_per_action_query": 2,
+        "positive_patches": 6.108907222747803,
+        "effective_patches": 4.012768268585205,
+        "patch_weight_rows": "M3 slots"
+      }
+    },
+    "m3_softmax": {
+      "parameters": 46911,
+      "loss_curve": [
+        2.3385462760925293,
+        2.0240840911865234,
+        1.8737882375717163,
+        2.0216290950775146,
+        2.0139403343200684,
+        1.8247437477111816,
+        1.982107162475586,
+        1.9090725183486938
+      ],
+      "validation": {
+        "cm_first4": 5.408151149749756,
+        "cm_all16": 6.988379001617432,
+        "repeat_pose": {
+          "cm_first4": 1.2623120546340942,
+          "cm_all16": 4.14495849609375
+        },
+        "episodes": [
+          {
+            "episode": "traj_88",
+            "frames": 82,
+            "cm_first4": 5.388871192932129,
+            "cm_all16": 6.847915172576904
+          },
+          {
+            "episode": "traj_89",
+            "frames": 83,
+            "cm_first4": 5.3893890380859375,
+            "cm_all16": 7.164371490478516
+          },
+          {
+            "episode": "traj_90",
+            "frames": 89,
+            "cm_first4": 5.356490135192871,
+            "cm_all16": 7.151323318481445
+          },
+          {
+            "episode": "traj_91",
+            "frames": 82,
+            "cm_first4": 5.361020565032959,
+            "cm_all16": 6.784106731414795
+          },
+          {
+            "episode": "traj_92",
+            "frames": 92,
+            "cm_first4": 5.4968695640563965,
+            "cm_all16": 7.374798774719238
+          },
+          {
+            "episode": "traj_93",
+            "frames": 83,
+            "cm_first4": 5.484833717346191,
+            "cm_all16": 6.615284442901611
+          },
+          {
+            "episode": "traj_94",
+            "frames": 74,
+            "cm_first4": 5.3556294441223145,
+            "cm_all16": 6.569211483001709
+          },
+          {
+            "episode": "traj_95",
+            "frames": 83,
+            "cm_first4": 5.419719696044922,
+            "cm_all16": 7.296739101409912
+          }
+        ],
+        "sources_per_action_query": 2,
+        "positive_patches": 256.0,
+        "effective_patches": 154.01722717285156,
+        "patch_weight_rows": "M3 slots"
+      }
+    },
+    "full_patch": {
+      "parameters": 46527,
+      "loss_curve": [
+        2.3378560543060303,
+        2.021223545074463,
+        1.8732566833496094,
+        2.019216537475586,
+        2.010462522506714,
+        1.8212999105453491,
+        1.9784080982208252,
+        1.9035658836364746
+      ],
+      "validation": {
+        "cm_first4": 5.392311096191406,
+        "cm_all16": 6.975579261779785,
+        "repeat_pose": {
+          "cm_first4": 1.2623120546340942,
+          "cm_all16": 4.14495849609375
+        },
+        "episodes": [
+          {
+            "episode": "traj_88",
+            "frames": 82,
+            "cm_first4": 5.367454528808594,
+            "cm_all16": 6.8327412605285645
+          },
+          {
+            "episode": "traj_89",
+            "frames": 83,
+            "cm_first4": 5.372314929962158,
+            "cm_all16": 7.158904552459717
+          },
+          {
+            "episode": "traj_90",
+            "frames": 89,
+            "cm_first4": 5.337928771972656,
+            "cm_all16": 7.137667655944824
+          },
+          {
+            "episode": "traj_91",
+            "frames": 82,
+            "cm_first4": 5.341556072235107,
+            "cm_all16": 6.762685775756836
+          },
+          {
+            "episode": "traj_92",
+            "frames": 92,
+            "cm_first4": 5.470798015594482,
+            "cm_all16": 7.354772090911865
+          },
+          {
+            "episode": "traj_93",
+            "frames": 83,
+            "cm_first4": 5.482742786407471,
+            "cm_all16": 6.617129325866699
+          },
+          {
+            "episode": "traj_94",
+            "frames": 74,
+            "cm_first4": 5.333797454833984,
+            "cm_all16": 6.545063018798828
+          },
+          {
+            "episode": "traj_95",
+            "frames": 83,
+            "cm_first4": 5.4200663566589355,
+            "cm_all16": 7.2918701171875
+          }
+        ],
+        "sources_per_action_query": 256,
+        "positive_patches": 256.0,
+        "effective_patches": 147.8386993408203,
+        "patch_weight_rows": "action steps at t=0"
+      }
+    }
+  }
+}
