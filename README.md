@@ -1,4 +1,6 @@
-# M3 + Flow Matching · PickCube
+# sparse_atten_robotics
+
+M3 + Flow Matching · PickCube
 
 这个独立仓库比较三种视觉读出。输入是基座相机冻结的 DINOv2 ViT-S/14 特征（224×224 图像、256 个 Patch）和当前夹爪的五个关键点。优化目标只有条件 Flow Matching 的速度 MSE。模型从零初始化，数据由外部路径传入。
 
