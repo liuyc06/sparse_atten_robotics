@@ -4,3 +4,5 @@ outputs/
 .venv/
 *.egg-info/
 .DS_Store
+build/
+dist/
